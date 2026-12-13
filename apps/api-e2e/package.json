@@ -1,0 +1,24 @@
+{
+  "name": "@nx-react-nest/api-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "api-e2e",
+    "projectType": "application",
+    "tags": [
+      "scope:api",
+      "type:e2e"
+    ],
+    "implicitDependencies": [
+      "api"
+    ],
+    "targets": {
+      "e2e": {
+        "cache": false,
+        "dependsOn": [
+          "^build"
+        ]
+      }
+    }
+  }
+}
