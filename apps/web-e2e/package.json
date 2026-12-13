@@ -1,0 +1,25 @@
+{
+  "name": "@nx-react-nest/web-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "web-e2e",
+    "projectType": "application",
+    "tags": [
+      "scope:web",
+      "type:e2e"
+    ],
+    "implicitDependencies": [
+      "web",
+      "api"
+    ],
+    "targets": {
+      "e2e": {
+        "cache": false,
+        "dependsOn": [
+          "^build"
+        ]
+      }
+    }
+  }
+}

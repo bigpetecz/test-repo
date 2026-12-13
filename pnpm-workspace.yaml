@@ -1,0 +1,17 @@
+packages:
+  - 'apps/*'
+
+# Keep the standalone workspace's Nx plugins and peer dependencies together.
+enableGlobalVirtualStore: false
+
+overrides:
+  cross-spawn: 7.1.1
+  websocket-driver: 0.8.3
+
+allowBuilds:
+  '@parcel/watcher': true
+  nx: true
+  '@swc/core': false
+  esbuild: false
+  unrs-resolver: false
+  '@nestjs/core': false
