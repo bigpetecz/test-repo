@@ -1,0 +1,10 @@
+node_modules/
+dist/
+out-tsc/
+test-output/
+coverage/
+.nx/
+.vitest/
+.pnpm-store/
+pnpm-lock.yaml
+*.tsbuildinfo

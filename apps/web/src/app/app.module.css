@@ -1,0 +1,21 @@
+.main {
+  width: min(100% - 3rem, 42rem);
+  margin: 12vh auto 0;
+  padding: 2rem;
+  border: 1px solid #d5dfe6;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.main h1 {
+  margin: 0 0 1rem;
+  font-size: 2rem;
+}
+
+.main p {
+  margin: 0;
+}
+
+.main [role='alert'] {
+  color: #983524;
+}
